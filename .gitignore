@@ -1,0 +1,19 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Berkas presentasi, laporan, dan materi dosen (tidak dibagikan di repo)
+*.pptx
+*.pdf
+*.docx
+
+# Lain-lain
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
